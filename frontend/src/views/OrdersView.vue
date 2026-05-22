@@ -27,7 +27,7 @@
             <div v-for="item in order.items" :key="item.productId" class="order-item">
               <div class="item-image">
                 <router-link :to="'/product/' + item.productId">
-                  <img :src="item.cover || '/images/product-potato.svg'" :alt="item.title" />
+                  <img :src="item.cover || (BASE_URL + 'images/product-potato.svg')" :alt="item.title" />
                 </router-link>
               </div>
               <div class="item-info">
@@ -77,6 +77,8 @@ import { ref, computed, onMounted } from 'vue'
 import { getOrders, simulatePay, cancelOrder, confirmReceive, simulateShip } from '../api/localOrders.js'
 import { getOrderStatusLabel, getOrderStatusColor } from '../utils/format.js'
 import EmptyState from '../components/common/EmptyState.vue'
+
+const BASE_URL = import.meta.env.BASE_URL || '/'
 
 const orders = ref([])
 const currentTab = ref('all')

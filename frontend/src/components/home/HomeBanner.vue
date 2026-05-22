@@ -20,9 +20,11 @@
 <script setup>
 import { ref, onMounted, onUnmounted } from 'vue'
 
+const BASE_URL = import.meta.env.BASE_URL || '/'
+
 const slides = [
-  { image: '/images/banner-1.svg', title: '看得见产地，买得到安心' },
-  { image: '/images/banner-2.svg', title: '直播只负责真实展示' }
+  { image: `${BASE_URL}images/banner-1.svg`, title: '看得见产地，买得到安心' },
+  { image: `${BASE_URL}images/banner-2.svg`, title: '直播只负责真实展示' }
 ]
 
 const current = ref(0)

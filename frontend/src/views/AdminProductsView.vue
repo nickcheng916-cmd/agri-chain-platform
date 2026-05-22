@@ -74,7 +74,7 @@
             </div>
             <div class="form-group full-width">
               <label class="form-label">封面图地址</label>
-              <input v-model="form.cover" class="form-input" placeholder="/images/product-potato.svg" />
+              <input v-model="form.cover" class="form-input" placeholder="picture/apples.jpg" />
             </div>
             <div class="form-group full-width">
               <label class="form-label">商品说明</label>

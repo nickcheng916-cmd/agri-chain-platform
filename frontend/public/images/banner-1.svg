@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200" width="400" height="200">
+  <defs>
+    <linearGradient id="bg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#e1251b;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ff7a1a;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="200" rx="12" fill="url(#bg1)"/>
+  <text x="200" y="85" font-size="28" font-weight="bold" text-anchor="middle" fill="white">看得见产地，买得到安心</text>
+  <text x="200" y="120" font-size="16" text-anchor="middle" fill="rgba(255,255,255,0.9)">从一颗种子到一份餐桌礼盒</text>
+  <text x="200" y="148" font-size="13" text-anchor="middle" fill="rgba(255,255,255,0.7)">完整展示农产品背后的产业链</text>
+</svg>

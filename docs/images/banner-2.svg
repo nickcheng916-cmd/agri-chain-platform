@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200" width="400" height="200">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3f8f46;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#5a8f7c;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="200" rx="12" fill="url(#bg2)"/>
+  <text x="200" y="85" font-size="28" font-weight="bold" text-anchor="middle" fill="white">直播只负责真实展示</text>
+  <text x="200" y="120" font-size="16" text-anchor="middle" fill="rgba(255,255,255,0.9)">购物回到商品页完成</text>
+  <text x="200" y="148" font-size="13" text-anchor="middle" fill="rgba(255,255,255,0.7)">先看见真实产地，再理性选择商品</text>
+</svg>

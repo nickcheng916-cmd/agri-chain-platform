@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 225" width="400" height="225">
+  <rect width="400" height="225" rx="12" fill="#2f241d"/>
+  <text x="200" y="90" font-size="60" text-anchor="middle">📹</text>
+  <text x="200" y="135" font-size="16" text-anchor="middle" fill="rgba(255,255,255,0.8)">实景直播</text>
+  <text x="200" y="160" font-size="12" text-anchor="middle" fill="rgba(255,255,255,0.5)">定时开播 · 产地实景</text>
+</svg>

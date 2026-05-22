@@ -1,0 +1,61 @@
+/* Responsive breakpoints */
+/* Mobile: < 769px (default) */
+/* Tablet: 769px - 1024px */
+/* Desktop: > 1024px */
+
+@media (min-width: 769px) {
+  .page-container {
+    padding: 20px 24px;
+  }
+
+  .section-title {
+    font-size: 22px;
+    margin-bottom: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .grid-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .grid-3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hide-mobile {
+    display: none !important;
+  }
+
+  .main-content {
+    padding-bottom: calc(var(--bottom-nav-height) + 16px);
+  }
+}
+
+@media (max-width: 480px) {
+  .grid-3 {
+    grid-template-columns: 1fr;
+  }
+
+  .btn {
+    padding: 8px 18px;
+    font-size: 13px;
+  }
+
+  .btn-lg {
+    padding: 12px 28px;
+    font-size: 15px;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .grid-4 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width: 1025px) {
+  .show-mobile-only {
+    display: none !important;
+  }
+}

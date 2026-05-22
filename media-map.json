@@ -1,0 +1,48 @@
+{
+  "pictureBase": "/picture/",
+  "videoBase": "/video/",
+  "productCovers": {
+    "p-potato-seed-001": "/picture/potatoes.jpg",
+    "p-potato-001": "/picture/potatoes.jpg",
+    "p-potato-prep-001": "/picture/potato-field.jpg",
+    "p-potato-noodle-001": "/picture/potato-noodles.jpg",
+    "p-potato-starch-001": "/picture/potato-starch.jpg",
+    "p-potato-gift-001": "/picture/potato-field.jpg",
+    "p-apple-seed-001": "/picture/apple-orchard.jpg",
+    "p-apple-001": "/picture/apples.jpg",
+    "p-apple-chip-001": "/picture/apple-chips.jpg",
+    "p-apple-vinegar-001": "/picture/apple-vinegar.jpg",
+    "p-apple-gift-001": "/picture/apples.jpg",
+    "p-corn-seed-001": "/picture/corn-kernels.jpg",
+    "p-corn-001": "/picture/corn-cob.jpg",
+    "p-corn-frozen-001": "/picture/corn-kernels.jpg",
+    "p-corn-can-001": "/picture/cornmeal-products.jpg",
+    "p-cornmeal-001": "/picture/cornmeal-products.jpg",
+    "p-chili-001": "/picture/chili-powder.jpg"
+  },
+  "fallbackByChain": {
+    "chain-potato": "/picture/potatoes.jpg",
+    "chain-apple": "/picture/apples.jpg",
+    "chain-corn": "/picture/corn-cob.jpg"
+  },
+  "liveVideos": {
+    "live-001": "/video/potato-field-live.mp4",
+    "live-002": "/video/potato-processing-live.mp4",
+    "live-003": "/video/apple-orchard-live.mp4",
+    "live-004": "/video/apple-processing-live.mp4",
+    "live-005": "/video/corn-field-live.mp4",
+    "live-006": "/video/corn-processing-live.mp4"
+  },
+  "chainNodeVideos": {
+    "chain-potato:seed": "/video/potato-field-live.mp4",
+    "chain-potato:fresh": "/video/potato-field-live.mp4",
+    "chain-potato:primary": "/video/potato-processing-live.mp4",
+    "chain-potato:processed": "/video/potato-processing-live.mp4",
+    "chain-apple:seed": "/video/apple-orchard-live.mp4",
+    "chain-apple:fresh": "/video/apple-orchard-live.mp4",
+    "chain-apple:processed": "/video/apple-processing-live.mp4",
+    "chain-corn:seed": "/video/corn-field-live.mp4",
+    "chain-corn:fresh": "/video/corn-field-live.mp4",
+    "chain-corn:processed": "/video/corn-processing-live.mp4"
+  }
+}

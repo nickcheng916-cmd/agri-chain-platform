@@ -20,8 +20,8 @@ export const seedProducts = [
     originalPrice: 22.0,
     stock: 500,
     sales: 860,
-    cover: '/images/product-potato.svg',
-    images: ['/images/product-potato.svg'],
+    cover: '/picture/potatoes.jpg',
+    images: ['/picture/potatoes.jpg'],
     tags: ['源头农资', '脱毒种薯', '产地直供'],
     description: '来自定西马铃薯繁育基地的脱毒一级种薯，适合西北地区种植，亩产可达3000斤以上。合作社统一采购，确保品质。',
     status: 'on',
@@ -43,8 +43,8 @@ export const seedProducts = [
     originalPrice: 39.9,
     stock: 300,
     sales: 1280,
-    cover: '/images/product-potato.svg',
-    images: ['/images/product-potato.svg'],
+    cover: '/picture/potatoes.jpg',
+    images: ['/picture/potatoes.jpg'],
     tags: ['产地直发', '链属优惠', '实景溯源'],
     description: '来自高原冷凉地区的红皮土豆，口感绵密，适合家庭囤货。昼夜温差大，淀粉含量高，是定西地标农产品。',
     status: 'on',
@@ -66,8 +66,8 @@ export const seedProducts = [
     originalPrice: 28.0,
     stock: 200,
     sales: 650,
-    cover: '/images/product-potato.svg',
-    images: ['/images/product-potato.svg'],
+    cover: '/picture/potatoes.jpg',
+    images: ['/picture/potatoes.jpg'],
     tags: ['初加工', '开袋即炒', '锁鲜包装'],
     description: '精选定西红皮土豆，清洗去皮切丝，真空锁鲜包装，冷链运输到家，开袋即可下锅翻炒。',
     status: 'on',
@@ -89,8 +89,8 @@ export const seedProducts = [
     originalPrice: 35.0,
     stock: 250,
     sales: 920,
-    cover: '/images/product-potato.svg',
-    images: ['/images/product-potato.svg'],
+    cover: '/picture/potato-noodles.jpg',
+    images: ['/picture/potato-noodles.jpg'],
     tags: ['深加工', '手工制作', '传统工艺'],
     description: '选用定西优质土豆淀粉，传统漏粉工艺，自然晾晒，无添加剂。口感劲道爽滑，适合火锅、炒菜、炖汤。',
     status: 'on',
@@ -112,8 +112,8 @@ export const seedProducts = [
     originalPrice: 178.0,
     stock: 100,
     sales: 340,
-    cover: '/images/product-potato.svg',
-    images: ['/images/product-potato.svg'],
+    cover: '/picture/potato-field.jpg',
+    images: ['/picture/potato-field.jpg'],
     tags: ['组合套餐', '链属优惠', '送礼首选'],
     description: '包含红皮土豆5斤、净菜土豆丝3斤、手工粉条2斤、土豆淀粉1斤，附赠产业链溯源手册。',
     status: 'on',
@@ -137,8 +137,8 @@ export const seedProducts = [
     originalPrice: 25.0,
     stock: 200,
     sales: 430,
-    cover: '/images/product-apple.svg',
-    images: ['/images/product-apple.svg'],
+    cover: '/picture/apple-orchard.jpg',
+    images: ['/picture/apple-orchard.jpg'],
     tags: ['源头农资', '矮砧苗木', '早果丰产'],
     description: '选用M9矮化砧木嫁接的富士苹果苗，适合黄土高原山地种植，栽后两年挂果。',
     status: 'on',
@@ -160,8 +160,8 @@ export const seedProducts = [
     originalPrice: 79.9,
     stock: 400,
     sales: 2100,
-    cover: '/images/product-apple.svg',
-    images: ['/images/product-apple.svg'],
+    cover: '/picture/apples.jpg',
+    images: ['/picture/apples.jpg'],
     tags: ['产地直发', '链属优惠', '实景溯源'],
     description: '海拔1000米以上黄土高原山地果园，日照充足、昼夜温差大，自然成熟采摘，不催熟不打蜡。',
     status: 'on',
@@ -183,8 +183,8 @@ export const seedProducts = [
     originalPrice: 32.0,
     stock: 350,
     sales: 780,
-    cover: '/images/product-apple.svg',
-    images: ['/images/product-apple.svg'],
+    cover: '/picture/apples.jpg',
+    images: ['/picture/apples.jpg'],
     tags: ['深加工', '真空低温', '健康零食'],
     description: '精选洛川富士苹果，低温真空脱水工艺，保留苹果天然风味，无添加剂，独立包装方便携带。',
     status: 'on',
@@ -206,8 +206,8 @@ export const seedProducts = [
     originalPrice: 38.0,
     stock: 300,
     sales: 560,
-    cover: '/images/product-apple.svg',
-    images: ['/images/product-apple.svg'],
+    cover: '/picture/apple-vinegar.jpg',
+    images: ['/picture/apple-vinegar.jpg'],
     tags: ['深加工', '纯粮酿造', '健康饮品'],
     description: '以洛川鲜苹果为原料，传统固态发酵工艺酿造，不勾兑不稀释，富含有机酸和维生素。',
     status: 'on',
@@ -229,8 +229,8 @@ export const seedProducts = [
     originalPrice: 228.0,
     stock: 150,
     sales: 490,
-    cover: '/images/product-apple.svg',
-    images: ['/images/product-apple.svg'],
+    cover: '/picture/apples.jpg',
+    images: ['/picture/apples.jpg'],
     tags: ['组合套餐', '精品礼盒', '节日送礼'],
     description: '每颗80mm以上精选大果，独立珍珠棉防撞包装，附赠苹果故事手册和产地证明卡。',
     status: 'on',
@@ -254,8 +254,8 @@ export const seedProducts = [
     originalPrice: 18.0,
     stock: 600,
     sales: 720,
-    cover: '/images/product-corn.svg',
-    images: ['/images/product-corn.svg'],
+    cover: '/picture/corn-kernels.jpg',
+    images: ['/picture/corn-kernels.jpg'],
     tags: ['源头农资', '水果玉米', '鲜食优选'],
     description: '超甜型水果玉米种子，含糖量高，皮薄汁多，适合鲜食和速冻加工。',
     status: 'on',
@@ -277,8 +277,8 @@ export const seedProducts = [
     originalPrice: 49.9,
     stock: 280,
     sales: 1560,
-    cover: '/images/product-corn.svg',
-    images: ['/images/product-corn.svg'],
+    cover: '/picture/corn-cob.jpg',
+    images: ['/picture/corn-cob.jpg'],
     tags: ['产地直发', '链属优惠', '可生吃'],
     description: '凌晨采摘，顺丰冷链直达。甜度可达18以上，皮薄汁多，可生吃、蒸煮、烧烤。',
     status: 'on',
@@ -300,8 +300,8 @@ export const seedProducts = [
     originalPrice: 25.0,
     stock: 350,
     sales: 880,
-    cover: '/images/product-corn.svg',
-    images: ['/images/product-corn.svg'],
+    cover: '/picture/corn-kernels.jpg',
+    images: ['/picture/corn-kernels.jpg'],
     tags: ['初加工', '速冻保鲜', '方便烹饪'],
     description: '采摘后2小时内完成剥粒和-35℃急速冷冻，完整保留玉米甜度和营养，解冻即用。',
     status: 'on',
@@ -323,8 +323,8 @@ export const seedProducts = [
     originalPrice: 55.0,
     stock: 200,
     sales: 620,
-    cover: '/images/product-corn.svg',
-    images: ['/images/product-corn.svg'],
+    cover: '/picture/cornmeal-products.jpg',
+    images: ['/picture/cornmeal-products.jpg'],
     tags: ['深加工', '罐头食品', '开罐即食'],
     description: '精选鲜嫩甜玉米粒，轻糖配方，高温杀菌罐装，保留玉米原始风味，开罐即可食用。',
     status: 'on',
@@ -348,8 +348,8 @@ export const seedProducts = [
     originalPrice: 22.0,
     stock: 400,
     sales: 1050,
-    cover: '/images/product-potato.svg',
-    images: ['/images/product-potato.svg'],
+    cover: '/picture/potatoes.jpg',
+    images: ['/picture/potatoes.jpg'],
     tags: ['配套周边', '农家手工', '佐餐必备'],
     description: '精选宝鸡线椒，自然晾干后石磨研磨，不添加色素和香精，搭配土豆粉条绝佳。',
     status: 'on',
@@ -371,8 +371,8 @@ export const seedProducts = [
     originalPrice: 23.0,
     stock: 300,
     sales: 480,
-    cover: '/images/product-corn.svg',
-    images: ['/images/product-corn.svg'],
+    cover: '/picture/cornmeal-products.jpg',
+    images: ['/picture/cornmeal-products.jpg'],
     tags: ['深加工', '石磨加工', '粗粮健康'],
     description: '精选忻州黄玉米，传统石磨低速研磨，不破坏玉米胚芽营养，适合做窝头、贴饼、玉米糊。',
     status: 'on',
@@ -394,9 +394,9 @@ export const seedChainNodes = [
     example: '土豆脱毒种薯、生态肥料、农膜农具',
     title: '从一颗种薯开始',
     desc: '展示土豆脱毒种薯的繁育过程，合作社统一采购优质种薯、生态有机肥料和农业农具，为高产打好基础。定西作为"中国马铃薯之乡"，拥有全国领先的种薯繁育技术。',
-    videoUrl: 'https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4',
+    videoUrl: '/video/potato-field-live.mp4',
     relatedProductIds: ['p-potato-seed-001'],
-    traceImages: ['/images/product-potato.svg']
+    traceImages: ['/picture/potatoes.jpg']
   },
   {
     id: 'node-potato-fresh',
@@ -408,9 +408,9 @@ export const seedChainNodes = [
     example: '新鲜现挖红皮土豆、原生态生鲜食材',
     title: '田间采挖实景',
     desc: '展示土豆从田间采挖、分拣、装筐的全过程。高原冷凉气候造就了定西土豆独特的品质：淀粉含量高、口感绵密。每一颗土豆都来自海拔1800米以上的示范田。',
-    videoUrl: 'https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4',
+    videoUrl: '/video/potato-field-live.mp4',
     relatedProductIds: ['p-potato-001'],
-    traceImages: ['/images/product-potato.svg']
+    traceImages: ['/picture/potatoes.jpg']
   },
   {
     id: 'node-potato-primary',
@@ -422,9 +422,9 @@ export const seedChainNodes = [
     example: '清洗、去皮、切丝、净菜、半成品',
     title: '从田间到餐桌的第一步',
     desc: '在产地完成土豆的清洗、去皮、切丝等初级加工，真空锁鲜包装，冷链运输。让消费者省去备菜时间，开袋即可烹饪。初加工车间就建在合作社旁边，保证新鲜度。',
-    videoUrl: 'https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4',
+    videoUrl: '/video/potato-processing-live.mp4',
     relatedProductIds: ['p-potato-washed-001'],
-    traceImages: ['/images/product-potato.svg']
+    traceImages: ['/picture/potatoes.jpg']
   },
   {
     id: 'node-potato-deep',
@@ -436,9 +436,9 @@ export const seedChainNodes = [
     example: '手工粉条、土豆淀粉、土豆罐头、预制菜',
     title: '一颗土豆的华丽转身',
     desc: '传统漏粉工艺制作手工土豆粉条，自然晾晒，无添加。同时生产土豆淀粉、土豆罐头等产品，实现农产品深加工增值，帮助农户增收。',
-    videoUrl: 'https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4',
+    videoUrl: '/video/potato-processing-live.mp4',
     relatedProductIds: ['p-potato-noodle-001', 'p-cornmeal-001'],
-    traceImages: ['/images/product-potato.svg']
+    traceImages: ['/picture/potato-noodles.jpg']
   },
   {
     id: 'node-potato-peripheral',
@@ -450,9 +450,9 @@ export const seedChainNodes = [
     example: '辣椒面、调料包、文创包装、农旅纪念品',
     title: '产业链的延伸生态',
     desc: '围绕土豆产业链，开发配套调料包（辣椒面、醋等）、文创包装和农旅纪念品，形成完整的助农生态圈，带动周边产业发展。',
-    videoUrl: 'https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4',
+    videoUrl: '/video/potato-processing-live.mp4',
     relatedProductIds: ['p-seasoning-001'],
-    traceImages: ['/images/product-potato.svg']
+    traceImages: ['/picture/potatoes.jpg']
   },
   {
     id: 'node-potato-combo',
@@ -464,9 +464,9 @@ export const seedChainNodes = [
     example: '家庭囤货装、企业团购装、同产地礼盒',
     title: '一条产业链的诚意',
     desc: '将整条产业链的产品组合成家庭囤货装、企业团购装和产地礼盒，让消费者一次购买即可体验完整的产业链产品。附赠产业链溯源手册，让您了解每一件产品的故事。',
-    videoUrl: 'https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4',
+    videoUrl: '/video/potato-processing-live.mp4',
     relatedProductIds: ['p-potato-gift-001'],
-    traceImages: ['/images/product-potato.svg']
+    traceImages: ['/picture/potato-field.jpg']
   },
 
   // 山地苹果产业链六大节点
@@ -480,9 +480,9 @@ export const seedChainNodes = [
     example: '矮砧苹果苗木、有机肥料、防鸟网',
     title: '从一株苗木扎根开始',
     desc: '展示矮化密植苹果园的建设过程，从苗木选择、土壤改良到灌溉系统搭建，洛川果农用科学种植方法保障苹果品质。',
-    videoUrl: 'https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4',
+    videoUrl: '/video/apple-orchard-live.mp4',
     relatedProductIds: ['p-apple-seed-001'],
-    traceImages: ['/images/product-apple.svg']
+    traceImages: ['/picture/apple-orchard.jpg']
   },
   {
     id: 'node-apple-fresh',
@@ -494,9 +494,9 @@ export const seedChainNodes = [
     example: '新鲜采摘山地富士苹果',
     title: '海拔1000米的阳光礼赠',
     desc: '展示黄土高原山地果园的苹果采摘过程，果农在10月金秋时节手工逐个采摘，确保每颗苹果都达到最佳成熟度。',
-    videoUrl: 'https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4',
+    videoUrl: '/video/apple-orchard-live.mp4',
     relatedProductIds: ['p-apple-001'],
-    traceImages: ['/images/product-apple.svg']
+    traceImages: ['/picture/apples.jpg']
   },
   {
     id: 'node-apple-primary',
@@ -508,9 +508,9 @@ export const seedChainNodes = [
     example: '分拣、清洗、打蜡、分级包装',
     title: '每一颗都经过精挑细选',
     desc: '展示苹果分选线，按大小、颜色、糖度分级，清洗后独立包装。合作社拥有现代化的分选设备，确保每一颗发出的苹果都品质统一。',
-    videoUrl: 'https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4',
+    videoUrl: '/video/apple-processing-live.mp4',
     relatedProductIds: ['p-apple-001'],
-    traceImages: ['/images/product-apple.svg']
+    traceImages: ['/picture/apples.jpg']
   },
   {
     id: 'node-apple-deep',
@@ -522,9 +522,9 @@ export const seedChainNodes = [
     example: '苹果脆片、苹果醋、苹果酱',
     title: '一颗苹果的百变可能',
     desc: '展示苹果深加工车间：低温真空脱水制作苹果脆片、传统固态发酵酿造苹果醋、慢火熬制苹果酱。深加工让次果也创造了价值。',
-    videoUrl: 'https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4',
+    videoUrl: '/video/apple-processing-live.mp4',
     relatedProductIds: ['p-apple-dried-001', 'p-apple-vinegar-001'],
-    traceImages: ['/images/product-apple.svg']
+    traceImages: ['/picture/apple-vinegar.jpg']
   },
   {
     id: 'node-apple-peripheral',
@@ -536,9 +536,9 @@ export const seedChainNodes = [
     example: '苹果花茶、果木烟熏调料、文创周边',
     title: '果香弥漫的周边生态',
     desc: '苹果花开时采摘制成花茶，果木用于制作烟熏调料，苹果文创周边让产业链更有温度。',
-    videoUrl: 'https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4',
+    videoUrl: '/video/apple-processing-live.mp4',
     relatedProductIds: [],
-    traceImages: ['/images/product-apple.svg']
+    traceImages: ['/picture/apples.jpg']
   },
   {
     id: 'node-apple-combo',
@@ -550,9 +550,9 @@ export const seedChainNodes = [
     example: '精品礼盒、企业团购、节日套餐',
     title: '把洛川的秋天装进礼盒',
     desc: '精选12枚80mm以上大果组成臻选礼盒，附赠苹果故事手册和产地证明。是企业团购、节日送礼、走亲访友的优选。',
-    videoUrl: 'https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4',
+    videoUrl: '/video/apple-processing-live.mp4',
     relatedProductIds: ['p-apple-gift-001'],
-    traceImages: ['/images/product-apple.svg']
+    traceImages: ['/picture/apples.jpg']
   },
 
   // 甜玉米产业链六大节点
@@ -566,9 +566,9 @@ export const seedChainNodes = [
     example: '水果甜玉米种子、有机肥、地膜',
     title: '选好种子，甜从源头开始',
     desc: '展示甜玉米种子的选择过程，合作社与农业科研院所合作，选用最适合忻州气候条件的超甜型品种。',
-    videoUrl: 'https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4',
+    videoUrl: '/video/corn-field-live.mp4',
     relatedProductIds: ['p-corn-seed-001'],
-    traceImages: ['/images/product-corn.svg']
+    traceImages: ['/picture/corn-kernels.jpg']
   },
   {
     id: 'node-corn-fresh',
@@ -580,9 +580,9 @@ export const seedChainNodes = [
     example: '凌晨采摘水果甜玉米',
     title: '凌晨5点的玉米田',
     desc: '展示凌晨采摘甜玉米的场景，为了保证新鲜度，果农在日出前开始采摘，2小时内完成包装和冷链发货。',
-    videoUrl: 'https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4',
+    videoUrl: '/video/corn-field-live.mp4',
     relatedProductIds: ['p-corn-001'],
-    traceImages: ['/images/product-corn.svg']
+    traceImages: ['/picture/corn-cob.jpg']
   },
   {
     id: 'node-corn-primary',
@@ -594,9 +594,9 @@ export const seedChainNodes = [
     example: '剥粒、速冻、分级包装',
     title: '2小时从田间到冷库',
     desc: '展示速冻甜玉米粒的生产过程：采摘后2小时内完成剥粒、清洗和-35℃急速冷冻，完整锁住玉米的甜度和营养。',
-    videoUrl: 'https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4',
+    videoUrl: '/video/corn-processing-live.mp4',
     relatedProductIds: ['p-corn-frozen-001'],
-    traceImages: ['/images/product-corn.svg']
+    traceImages: ['/picture/corn-kernels.jpg']
   },
   {
     id: 'node-corn-deep',
@@ -608,9 +608,9 @@ export const seedChainNodes = [
     example: '甜玉米罐头、玉米面、玉米油',
     title: '一粒玉米的多重价值',
     desc: '展示甜玉米深加工产品线：整粒罐头、石磨玉米面、冷榨玉米油。深加工让农产品附加值提升3-5倍。',
-    videoUrl: 'https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4',
+    videoUrl: '/video/corn-processing-live.mp4',
     relatedProductIds: ['p-corn-can-001', 'p-cornmeal-001'],
-    traceImages: ['/images/product-corn.svg']
+    traceImages: ['/picture/cornmeal-products.jpg']
   },
   {
     id: 'node-corn-peripheral',
@@ -622,9 +622,9 @@ export const seedChainNodes = [
     example: '玉米须茶、农旅体验、文创产品',
     title: '玉米田不只是种地',
     desc: '玉米须可以制成保健茶，玉米田可以开展农旅体验活动，让城里的孩子了解玉米的生长过程。',
-    videoUrl: 'https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4',
+    videoUrl: '/video/corn-processing-live.mp4',
     relatedProductIds: [],
-    traceImages: ['/images/product-corn.svg']
+    traceImages: ['/picture/corn-cob.jpg']
   },
   {
     id: 'node-corn-combo',
@@ -636,9 +636,9 @@ export const seedChainNodes = [
     example: '家庭早餐套餐、企业食堂团购',
     title: '从田头到餐桌的全链路',
     desc: '将鲜玉米、速冻玉米粒、玉米罐头、玉米面组合成套餐，适合家庭早餐、企业食堂采购。',
-    videoUrl: 'https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4',
+    videoUrl: '/video/corn-processing-live.mp4',
     relatedProductIds: [],
-    traceImages: ['/images/product-corn.svg']
+    traceImages: ['/picture/cornmeal-products.jpg']
   }
 ]
 
@@ -655,7 +655,7 @@ export const seedLiveSchedules = [
     weekday: '周一 / 周三 / 周五',
     timeRange: '10:00 - 10:40',
     status: 'scheduled',
-    previewVideoUrl: 'https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4',
+    previewVideoUrl: '/video/potato-field-live.mp4',
     relatedProductId: 'p-potato-001',
     allowReserve: true,
     reservedCount: 56
@@ -670,7 +670,7 @@ export const seedLiveSchedules = [
     weekday: '周二 / 周四',
     timeRange: '14:00 - 14:40',
     status: 'scheduled',
-    previewVideoUrl: 'https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4',
+    previewVideoUrl: '/video/potato-processing-live.mp4',
     relatedProductId: 'p-potato-noodle-001',
     allowReserve: true,
     reservedCount: 38
@@ -685,7 +685,7 @@ export const seedLiveSchedules = [
     weekday: '周三 / 周六',
     timeRange: '09:00 - 09:40',
     status: 'scheduled',
-    previewVideoUrl: 'https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4',
+    previewVideoUrl: '/video/apple-orchard-live.mp4',
     relatedProductId: 'p-apple-001',
     allowReserve: true,
     reservedCount: 72
@@ -700,7 +700,7 @@ export const seedLiveSchedules = [
     weekday: '周四 / 周日',
     timeRange: '15:00 - 15:40',
     status: 'scheduled',
-    previewVideoUrl: 'https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4',
+    previewVideoUrl: '/video/apple-processing-live.mp4',
     relatedProductId: 'p-apple-gift-001',
     allowReserve: true,
     reservedCount: 45
@@ -715,7 +715,7 @@ export const seedLiveSchedules = [
     weekday: '周一 / 周五',
     timeRange: '06:00 - 06:40',
     status: 'scheduled',
-    previewVideoUrl: 'https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4',
+    previewVideoUrl: '/video/corn-field-live.mp4',
     relatedProductId: 'p-corn-001',
     allowReserve: true,
     reservedCount: 63
@@ -730,7 +730,7 @@ export const seedLiveSchedules = [
     weekday: '周二 / 周六',
     timeRange: '11:00 - 11:40',
     status: 'scheduled',
-    previewVideoUrl: 'https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4',
+    previewVideoUrl: '/video/corn-processing-live.mp4',
     relatedProductId: 'p-corn-frozen-001',
     allowReserve: true,
     reservedCount: 29
